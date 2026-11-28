@@ -1,13 +1,28 @@
 # SudokuSolver
 
-This is a simple Sudoku solver built with C++ . It can solve a sudoku puzzle with input file.
+A simple Sudoku solver built with **C++**. It solves a sudoku puzzle from an input file.
 
 ## Usage
-### Windows
+
+Prepare an input file (examples in `input/case1.txt` to `case3.txt`) and run:
+
+```bash
+g++ main.cpp -o solver
+./solver input/case1.txt
+```
+
+The solution is written to the output folder (see `output/case1.txt`).
+
+## Project Structure
 
 ```
-g++ .\main.cpp -o .\main.exe && .\main
+├── main.cpp            # Solver implementation
+├── input/              # Puzzle input cases
+├── output/             # Solved outputs
+├── Docs/Screenshot.png # Program screenshot
+└── README.md
 ```
-Then you can input a sudoku puzzle in the input file.
-## Screenshot
-![Screenshot](./Docs/Screenshot.png)
+
+## License
+
+No license declared.
